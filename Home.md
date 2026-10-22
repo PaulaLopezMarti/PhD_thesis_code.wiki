@@ -15,7 +15,7 @@ These priors are then integrated into a statistical fine-mapping model to refine
 The second stage focuses on the biological interpretation of the prioritized variants.
 Fine-mapping results are integrated with PCHi-C interactions, promoter annotations and coding sequence information to prioritize the genes most likely affected by candidate causal variants.
 
-<img width="2480" height="1451" alt="Fig01_EpimultiCOGS_scheme" src="https://github.com/user-attachments/assets/fd52653b-b2a2-4933-ab1d-d1e4af1ed865" />
+![Fig01_EpimultiCOGS_scheme](https://github.com/user-attachments/assets/fd52653b-b2a2-4933-ab1d-d1e4af1ed865)
 
 
 The implementation of these analytical steps relies on the integration of well-established computational methods.
@@ -28,7 +28,7 @@ The computational workflow described here builds on the methods, scripts, and re
 The following sections document their implementation in our analysis, including data preparation, parameter settings, quality-control procedures, and the scripts used at each stage.
 For further methodological details, please refer to the official documentation and repositories.
 
-------------------------------------------------------------------------
+
 
 # Software requirements
 
@@ -44,9 +44,9 @@ For further methodological details, please refer to the official documentation a
   - [Rfast](https://doi.org/10.32614/CRAN.package.Rfast)
   - cowplot / patchwork
 
-------------------------------------------------------------------------
 
-# Summary of workflow
+
+# Workflow summary
 
 1.  Data preparation
 
