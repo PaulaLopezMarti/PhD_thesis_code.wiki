@@ -15,6 +15,9 @@ These priors are then integrated into a statistical fine-mapping model to refine
 The second stage focuses on the biological interpretation of the prioritized variants.
 Fine-mapping results are integrated with PCHi-C interactions, promoter annotations and coding sequence information to prioritize the genes most likely affected by candidate causal variants.
 
+<img width="2480" height="1451" alt="Fig01_EpimultiCOGS_scheme" src="https://github.com/user-attachments/assets/fd52653b-b2a2-4933-ab1d-d1e4af1ed865" />
+
+
 The implementation of these analytical steps relies on the integration of well-established computational methods.
 On the one hand, functional fine-mapping is performed using [PolyFun](https://github.com/omerwe/polyfun) and [SusieR](https://stephenslab.github.io/susieR/), which are used to estimate the functionally informed prior probabilities and identify candidate candidate causal variants, respectively.
 
@@ -27,7 +30,7 @@ For further methodological details, please refer to the official documentation a
 
 ------------------------------------------------------------------------
 
-## Software requirements
+# Software requirements
 
 - [PLINK](https://www.cog-genomics.org/plink/2.0/) (1.9 & 2.0) *#check if all can be done in one version of plink*
 - [PolyFun](https://github.com/omerwe/polyfun)
@@ -43,7 +46,7 @@ For further methodological details, please refer to the official documentation a
 
 ------------------------------------------------------------------------
 
-## Summary of workflow
+# Summary of workflow
 
 1.  Data preparation
 
@@ -76,33 +79,3 @@ For further methodological details, please refer to the official documentation a
         6.  Benchmarking epigenetic combinations
 
 3.  Gene prioritization with multiCOGS
-
-------------------------------------------------------------------------
-
-## Data requirements
-
-Running epi-multiCOGS requires three types of input data:
-
-- **Functional annotations:** Genomic regions containing the functional annotations used for functional fine-mapping.
-  These may include enhancer regions, promoter regions, coding sequences, or other regulatory elements relevant to the cell types of interest.
-
-  Functional annotations must be provided in BED format, with at least three columns: chromosome (chr), start position (start), and end position (end).
-
-- **GWAS summary statistics:** Summary statistics for the set of SNPs included in the analysis.
-  The data must include minimum the following information for each SNP:
-
-  - SNP identifier (SNP ID)
-
-  - Chromosome (chr)
-
-  - Base-pair position (BP)
-
-  - P-value (P)
-
-  - Z-score (Z)
-
-    In addition, the GWAS population must be specified, along with the number of cases and controls.
-
-- **Matched-ancestry reference panel:** A genotype reference panel matched to the ancestry of the GWAS population.
-  Because the analysis uses GWAS summary statistics rather than individual-level genotype data, a reference panel is required for several steps of the pipeline, including the computation of linkage disequilibrium (LD) matrices.
-  It can be downloaded from public resources and processed as described below.
