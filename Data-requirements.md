@@ -1,5 +1,3 @@
-# Data requirements
-
 Running epi-multiCOGS requires four types of input data:
 
 - **Functional annotations:** Genomic regions containing the functional annotations used for functional fine-mapping.
